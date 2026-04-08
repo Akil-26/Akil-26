@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=500&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Flutter+Developer;FastAPI+Engineer;AI+Explorer;Simplify+&+Implement" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=500&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Flutter+Developer;FastAPI;AI+Explorer;Simplify+&+Implement" />
 </p>
 
 ---
